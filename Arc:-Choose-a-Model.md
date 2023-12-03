@@ -41,4 +41,13 @@
   - Support for SATA Controller
   - Support for RAID/SCSI/HBA Controller
   - NVMe Cache working
-  - Support for Hypervisor 
+  - Support for Hypervisor
+
+### epyc7002 - DT
+
+  - Hardwaresupport for AMD (may work on Intel)
+  - Support for SATA Controller
+  - Support for RAID/SCSI/HBA Controller (experimental)
+  - NVMe Cache working
+  - Support for Hypervisor
+  - Possible to get i915 working with Community Script (for now)
