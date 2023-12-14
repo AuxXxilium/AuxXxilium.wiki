@@ -11,8 +11,8 @@
 * **localrss**: Local RSS Server for DSM Installation (always selected)
 * **misc**: Utilities we need (always selected)
 * **wol**: WOL enable Wake on LAN (always selected)
-
-* **amepatch**: Patch for Syno AME
+---
+* **amepatch**: Patch for Syno AME (Do not use with Arc Patch)
 * **codecpatch**: Patch for Synocodectool
 * **cpufreqscaling**: Enable CPU Frequency Scaling Function (removed for now, only optical effect)
 * **cpuinfo**: Adds real CPU Informations to Control Panel
