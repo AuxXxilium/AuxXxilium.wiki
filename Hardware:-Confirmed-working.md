@@ -3,28 +3,30 @@
   + AMD (working for me with 5600X)
 
 ### Ethernet:
-  + Aquantia AQtion AQC107/AQC111/AQC113
-  + Broadcom NetXtreme BCM5719
-  + Intel E1000/E1000e
-  + Intel i211/i219/i225/i226/i350
+  + Marvel FastLinQ / Aquantia AQtion AQC107 / AQC111 / AQC113 (atlantic)
+  + Broadcom NetXtreme BCM5719 (tg3)
+  + Intel E1000 / E1000e (e1000 / e1000e)
+  + Intel i211 / i219 / i350 (igb)
+  + Intel i225 / i226 (igc)
   + Intel 82599ES SFI/SFP+
-  + Marvel FastLinQ Edge
-  + Realtek R8125/R8169
-  + VMWare VMXNet3
+  + Realtek R8125 (r8125)
+  + Realtek R8168 / R8111 (r8168)
+  + Realtek R8169 (r8169)
+  + VMWare VMXNet3 (vmxnet3)
   + VirtIO Net
 
 ### SCSI:
-  + VMWare PVSCSI
+  + VMWare PVSCSI (vmw_pvscsi)
   + VirtIO SCSI
-  + LSI HBA
-  + Adaptec HBA
-  + HP P420i
+  + LSI HBA (mpt3sas)
+  + Adaptec HBA (aacraid)
+  + HP P420i (hpsa)
 
 ### SATA:
-  + VMWare SATA
-  + Intel Native SATA 3rd to 12th Gen
-  + AMD Native SATA
-  + Asmedia SATA Controller 
+  + VMWare SATA (ahci)
+  + Intel Native SATA 3rd to 12th Gen (ahci)
+  + AMD Native SATA (ahci)
+  + Asmedia SATA Controller (ahci) 
 
 ### Hypervisor:
   + VMware vSphere ESXi (latest 7.0 and 8.0 Builds)
@@ -39,4 +41,5 @@
   + Samsung 980/980 Pro
 
 ### GPU
+  + Intel iGPU: 4th Gen / 7th / 8th Gen (i915)
   + Nvidia GTX 1650 (only Modells without additional Powerplug - https://a.co/d/9uqiqak)
