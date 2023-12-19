@@ -11,4 +11,5 @@
 ### i915 on other Models
   + Add i915 Addon
   + Check the output of ssh commands: `lspci -nnk` and `dmesg | grep i915`
+
 ![Screenshot 2023-12-19 225533](https://github.com/AuxXxilium/AuxXxilium/assets/67025065/8d42c3ed-9c3b-498d-8e99-48344b56d738)
