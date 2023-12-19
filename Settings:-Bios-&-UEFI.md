@@ -8,7 +8,8 @@
 ### Recommended for Native Installation
 
   - Use UEFI (if possible)
-  - Enable Above 4G Decoding (possible that your Hardware need to disable it)
+  - Enable Above 4G Decoding (possible that your Hardware need to disable it - both options possible)
+  - Enable IOMMU
   - Disable C1E Support (to support higher ACPI states, not on every Board needed)
   - Optional: Disable all unused Devices - DSM only can handle 8 PCI Strings
 
@@ -20,7 +21,7 @@
 
 ---
 
-### If you have Problems with boot
+### If you encounter Problems with boot
 
   - Disable Serial Console in ILO, IPMI and so on...
   - Disable PXE Boot
