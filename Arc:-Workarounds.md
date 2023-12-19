@@ -7,3 +7,8 @@
 
 ### SA6400 and i915
   + To get i915 on SA6400 working: https://blog.jim.plus/blog/post/jim/synology-sa6400-with-i915
+
+### i915 on other Models
+  + Add i915 Addon
+  + Check the output commands below
+![Screenshot 2023-12-19 225533](https://github.com/AuxXxilium/AuxXxilium/assets/67025065/8d42c3ed-9c3b-498d-8e99-48344b56d738)
