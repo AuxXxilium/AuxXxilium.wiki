@@ -1,6 +1,7 @@
 ### Network:
   + If you have an issue that your DSM is not shown in Network: Switch LKM "prod" or "dev" both can work, depends on Hardware.
   + If you don’t get an ip while boot, shut down and power on device (do not restart and check that fastboot/silentboot is disabled)
+  + If you encounter issues with Syno Connection, disable IPv6 and DoT / DoH
 
 ### HP Systems:
   + If you have an issue that your DSM is not booting correctly: Set Directboot to "true". (Some HP Device will only work with Directboot.)
