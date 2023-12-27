@@ -1,3 +1,6 @@
+### First boot
+  + The first boot after DSM installation can take up to 20 minutes. So stay patient. 
+
 ### Network:
   + If you have an issue that your DSM is not shown in Network: Switch LKM "prod" or "dev" both can work, depends on Hardware.
   + If you don’t get an ip while boot, shut down and power on device (do not restart and check that fastboot/silentboot is disabled)
