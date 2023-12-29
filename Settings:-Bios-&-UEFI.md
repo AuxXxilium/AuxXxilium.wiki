@@ -24,7 +24,6 @@
 ### If you encounter Problems with boot
 
   - Disable Serial Console in ILO, IPMI and so on...
-  - Disable PXE Boot
   - Disable rBAR
   - Disable SR-IOV
 
