@@ -10,8 +10,8 @@
   - Use UEFI (if possible)
   - Enable Above 4G Decoding (possible that your Hardware need to disable it - both options possible)
   - Enable IOMMU
-  - Disable C1E Support (to support higher ACPI states, not on every Board needed)
-  - Optional: Disable all unused Devices - DSM only can handle 8 PCI Strings
+  - Disable C1E Support
+  - Disable all unused Devices - DSM only can handle 8 PCI Strings
 
 ---
 
