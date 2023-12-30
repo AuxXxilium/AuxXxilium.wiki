@@ -3,6 +3,7 @@
   - Hardwaresupport for Intel (may work on AMD eq. HP Microserver Gen7)
   - Support for SATA Controller
   - Support for RAID/SCSI/HBA Controller
+  - Support for USB Mount as Internal
   - NVMe Cache working
   - Support for Hypervisor
 
@@ -20,6 +21,7 @@
   - Possible to get i915 (Intel Graphics) working
   - Support for SATA Controller
   - Support for RAID/SCSI/HBA Controller
+  - Support for USB Mount as Internal
   - CPU needs FMA3/MOVBE Instructions
   - NVMe Cache working
   - Support for Hypervisor 
@@ -40,6 +42,7 @@
   - Possible to get Nvidia Graphics working
   - Support for SATA Controller
   - Support for RAID/SCSI/HBA Controller
+  - Support for USB Mount as Internal
   - NVMe Cache working
   - Support for Hypervisor
 
