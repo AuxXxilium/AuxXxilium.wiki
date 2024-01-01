@@ -2,13 +2,16 @@
 
   - ARC Loader Disk at SATA 0:0
   - Data Disks at SATA 0:1 - 0:7 / SATA x:0 - x:7 /  SCSI x:0 - x:7
-  - Arc Loader should build a custom Drivemap automatically
+  - Do not use some kind of virtual LSI Logic SAS with Virtual Disks (Disk Serials are the same and DSM can't identify the Disk correctly)
+  - Arc Loader should build a custom Drivemap automatically (DT)
+  - Arc Loader will show you Drivemap Options to choose (nonDT)
 
 ---
 
 ### VMware ESXi Settings
 
   - Networking - vSwitch - Edit - Security - MAC address changes - ACCEPT
+  - Networking - vSwitch - Edit - Security - Allow forged transmits - ACCEPT
 
 ### Open VM Tools for ESXi
 
