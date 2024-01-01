@@ -1,6 +1,7 @@
 ### broadwell / broadwellnk / broadwellnkv2 / broadwellnkbap - nonDT
 
   - Hardwaresupport for Intel (may work on AMD eq. HP Microserver Gen7)
+  - Up to 16 Threads (broadwell) / 24 Threads (broadwellnk)
   - Support for SATA Controller
   - Support for RAID/SCSI/HBA Controller
   - Support for USB Mount as Internal
@@ -10,6 +11,7 @@
 ### r1000 / v1000 - DT
 
   - Hardwaresupport for AMD (may work on Intel)
+  - Up to 16 Threads
   - Support for SATA Controller
   - No support for RAID/SCSI/HBA Controller
   - NVMe Cache working
@@ -18,6 +20,7 @@
 ### apollolake - nonDT
 
   - Hardwaresupport for Intel (may work on AMD)
+  - Up to 8 Threads
   - Possible to get i915 (Intel Graphics) working
   - Support for SATA Controller
   - Support for RAID/SCSI/HBA Controller
@@ -29,6 +32,7 @@
 ### geminilake - DT
 
   - Hardwaresupport for Intel (may work on AMD)
+  - Up to 8 Threads
   - Possible to get i915 (Intel Graphics) working
   - Support for SATA Controller
   - No support for RAID/SCSI/HBA Controller
@@ -39,6 +43,7 @@
 ### denverton - nonDT
 
   - Hardwaresupport for Intel (may work on AMD)
+  - Up to 16 Threads
   - Possible to get Nvidia Graphics working
   - Support for SATA Controller
   - Support for RAID/SCSI/HBA Controller
@@ -49,6 +54,7 @@
 ### epyc7002 - DT
 
   - Hardwaresupport for AMD (may work on Intel)
+  - Up to 24 Threads
   - Support for SATA Controller
   - No support for RAID/SCSI/HBA Controller
   - NVMe Cache working
