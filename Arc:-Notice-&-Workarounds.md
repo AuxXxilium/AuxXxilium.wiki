@@ -3,11 +3,12 @@
 
 ### Network:
   + If you have an issue that your DSM is not shown in Network: Switch LKM "prod" or "dev" both can work, depends on Hardware.
-  + If you don’t get an ip while boot, shut down and power on device (do not restart and check that fastboot/silentboot is disabled)
-  + If you encounter issues with Syno Connection, disable IPv6 and DoT / DoH
+  + If you don’t get an ip while boot, shut down and power on Device. (do not restart and check that fastboot/silentboot is disabled)
+  + If you encounter issues with Syno Connection, disable IPv6 and DoT / DoH.
+  + If you use Realtek Chips, go to Modules in Arc and deselect one of r8168 / r8169 / r8169_lk ... - Build and boot again.
 
 ### Disks:
-  + Make sure your Disks use 512e or 4kn Blocksize.
+  + If your SAS Disks are not detected: Make sure your Disks use 512e or 4kn Blocksize.
 
 ### HP Systems:
   + If you have an issue that your DSM is not booting correctly: Set Directboot to "true". (Some HP Device will only work with Directboot.)
