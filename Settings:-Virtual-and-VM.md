@@ -12,6 +12,7 @@
 
   - Networking - vSwitch - Edit - Security - MAC address changes - ACCEPT
   - Networking - vSwitch - Edit - Security - Allow forged transmits - ACCEPT
+  - For VMM, Container, Docker: Networking - vSwitch - Edit - Security - Promiscuous mode - ACCEPT
 
 ### Open VM Tools for ESXi
 
