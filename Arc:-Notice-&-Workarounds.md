@@ -12,6 +12,7 @@
 
 ### HP Systems:
   + If you have an issue that your DSM is not booting correctly: Set Directboot to "true". (Some HP Device will only work with Directboot.)
+  + If you use a HP P420i Controller -> https://www.youtube.com/watch?v=JuaezJd4C3I
 
 ### SA6400 and i915
   + To get i915 on SA6400 working: https://blog.jim.plus/blog/post/jim/synology-sa6400-with-i915
