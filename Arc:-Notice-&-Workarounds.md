@@ -9,6 +9,7 @@
 
 ### Disks:
   + If your SAS Disks are not detected: Make sure your Disks use 512e or 4kn Blocksize.
+  + Disks need a unique Serial, this can cause Issues with Raid Controller. Best to use HBA and avoid using LSI Logic SAS in Hypervisor.
 
 ### HP Systems:
   + If you have an issue that your DSM is not booting correctly: Set Directboot to "true". (Some HP Device will only work with Directboot.)
