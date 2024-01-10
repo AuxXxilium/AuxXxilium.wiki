@@ -40,9 +40,7 @@
 * cxgb4 "Chelsio T4/T5/T6 Network Driver"
 * cxgb4vf "Chelsio T4/T5/T6 Virtual Function (VF) Network Driver"
 * dme1737 "DME1737 sensors"
-* drm "DRM shared core routines
-DRM bridge infrastructure
-DRM panel infrastructure"
+* drm "DRM shared core routines"
 * drm_kms_helper "DRM KMS helper"
 * drm_panel_orientation_quirks "drm_panel_orientation_quirks.ko"
 * dvb-core "DVB Core Driver"
@@ -193,9 +191,7 @@ DRM panel infrastructure"
 * cxgb4vf "Chelsio T4/T5/T6 Virtual Function (VF) Network Driver"
 * dm9601 "Davicom DM96xx USB 10/100 ethernet devices"
 * dme1737 "DME1737 sensors"
-* drm "DRM shared core routines
-DRM bridge infrastructure
-DRM panel infrastructure"
+* drm "DRM shared core routines"
 * drm_kms_helper "DRM KMS helper"
 * drm_panel_orientation_quirks "drm_panel_orientation_quirks.ko"
 * dvb-core "DVB Core Driver"
@@ -1127,6 +1123,9 @@ DRM panel infrastructure"
 * vmxnet3 "VMware vmxnet3 virtual NIC driver"
 * vub300 "VUB300 USB to SD/MMC/SDIO adapter driver"
 
+### firmware
+
+
 ### geminilake-4.4.180
 
 * 3w-9xxx "3ware 9000 Storage Controller Linux Driver"
@@ -1165,9 +1164,7 @@ DRM panel infrastructure"
 * cxgb4 "Chelsio T4/T5/T6 Network Driver"
 * cxgb4vf "Chelsio T4/T5/T6 Virtual Function (VF) Network Driver"
 * dme1737 "DME1737 sensors"
-* drm "DRM shared core routines
-DRM bridge infrastructure
-DRM panel infrastructure"
+* drm "DRM shared core routines"
 * drm_kms_helper "DRM KMS helper"
 * drm_panel_orientation_quirks "drm_panel_orientation_quirks.ko"
 * dvb-core "DVB Core Driver"
@@ -1315,9 +1312,7 @@ DRM panel infrastructure"
 * cxgb4vf "Chelsio T4/T5/T6 Virtual Function (VF) Network Driver"
 * dm9601 "Davicom DM96xx USB 10/100 ethernet devices"
 * dme1737 "DME1737 sensors"
-* drm "DRM shared core routines
-DRM bridge infrastructure
-DRM panel infrastructure"
+* drm "DRM shared core routines"
 * drm_kms_helper "DRM KMS helper"
 * drm_panel_orientation_quirks "drm_panel_orientation_quirks.ko"
 * dvb-core "DVB Core Driver"
@@ -1990,4 +1985,4 @@ DRM panel infrastructure"
 * vmxnet3 "VMware vmxnet3 virtual NIC driver"
 * vub300 "VUB300 USB to SD/MMC/SDIO adapter driver"
 
-Update: 23.08.13
+Update: 24.01.10
