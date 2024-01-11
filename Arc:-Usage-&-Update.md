@@ -1,6 +1,6 @@
 ### 1G vs 4G Version
 
-There is no difference in Features, only the 3rd Partition is expanded, because of some DNS are blocking Github download and we need to use Syno's Fullimage.
+There is no difference in Features, only the 3rd Partition is expanded, because of some DNS are blocking Github download and we need to use Syno's Fullimage or you use Offline Mode.
 
 ### Use Display Output
 
