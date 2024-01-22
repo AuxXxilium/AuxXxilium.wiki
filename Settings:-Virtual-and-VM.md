@@ -19,6 +19,9 @@
   - Get VM Shutdown/Reboot from Hypervisor Menu and advanced Features working
   - Download Open-VM-Tools for DSM: [Open-VM-Tools](https://github.com/AuxXxilium/synology-dsm-open-vm-tools/releases/latest)
 
+### Qemu Guest Agent for Proxmox/Unraid
+  - https://xpenology.com/forum/topic/69482-qemu-guest-agent-install/
+
 ---
 
 ### Proxmox Settings
