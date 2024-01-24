@@ -18,6 +18,9 @@
 ### SA6400 and i915
   + To get i915 on SA6400 working: https://blog.jim.plus/blog/post/jim/synology-sa6400-with-i915
 
+### nVidia GPU
+  + This should work on most Systems: https://github.com/pdbear/syno_nvidia_gpu_driver
+
 ### i915 on other Models
   + Add i915 Addon
   + Check the output of ssh commands: `lspci -nnk` and `dmesg | grep i915`
