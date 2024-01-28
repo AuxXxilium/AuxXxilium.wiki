@@ -12,7 +12,7 @@
   + Disks need a unique Serial, this can cause Issues with Raid Controller. Best to use HBA and avoid using LSI Logic SAS in Hypervisor.
 
 ### HP Systems:
-  + If you have an issue that your DSM is not booting correctly: Set Directboot to "true". (Some HP Device will only work with Directboot.)
+  + If you have an issue that your DSM is not booting correctly: Set Directboot to "true". (Some HP Systems(Mostly HP Microserver will only work with Directboot.)
   + If you use a HP P420i Controller -> https://www.youtube.com/watch?v=JuaezJd4C3I
 
 ### SA6400 and i915
