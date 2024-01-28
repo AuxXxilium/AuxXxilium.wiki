@@ -20,7 +20,7 @@
   + If integrated i915 isn't working: https://blog.jim.plus/blog/post/jim/synology-sa6400-with-i915
 
 ### nVidia GPU
-  + This should work on most Systems: https://github.com/pdbear/syno_nvidia_gpu_driver
+  + This should work for the most Systems: https://github.com/pdbear/syno_nvidia_gpu_driver
 
 ### i915 on other Models
   + Add i915 Addon
