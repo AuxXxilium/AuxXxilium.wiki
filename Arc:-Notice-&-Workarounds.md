@@ -16,7 +16,8 @@
   + If you use a HP P420i Controller -> https://www.youtube.com/watch?v=JuaezJd4C3I
 
 ### SA6400 and i915
-  + To get i915 on SA6400 working: https://blog.jim.plus/blog/post/jim/synology-sa6400-with-i915
+  + i915 Modules are builtin for up to 13th Gen. So try this first.
+  + If integrated i915 isn't working: https://blog.jim.plus/blog/post/jim/synology-sa6400-with-i915
 
 ### nVidia GPU
   + This should work on most Systems: https://github.com/pdbear/syno_nvidia_gpu_driver
