@@ -22,7 +22,7 @@
 
   - Hardwaresupport for Intel (may work on AMD)
   - Up to 8 Threads
-  - Possible to get i915 (Intel Graphics) working
+  - Possible to get i915 (Intel Graphics up to 10th Gen) working
   - Support for SATA Controller
   - Support for RAID/SCSI/HBA Controller
   - Support for USB Mount as Internal and External
@@ -34,7 +34,7 @@
 
   - Hardwaresupport for Intel (may work on AMD)
   - Up to 8 Threads
-  - Possible to get i915 (Intel Graphics) working
+  - Possible to get i915 (Intel Graphics up to 10th Gen) working
   - Support for SATA Controller
   - No support for RAID/SCSI/HBA Controller
   - NVMe Cache working
@@ -56,6 +56,7 @@
 
   - Hardwaresupport for AMD (may work on Intel)
   - Up to 24 Threads
+  - Possible to get i915 (Intel Graphics up to 13th Gen) working
   - Support for SATA Controller
   - No support for RAID/SCSI/HBA Controller
   - Support for USB Mount as Internal
