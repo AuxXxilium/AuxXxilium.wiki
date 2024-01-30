@@ -4,7 +4,7 @@
   - Up to 16 Threads (broadwell) / 24 Threads (broadwellnk)
   - Support for SATA Controller
   - Support for RAID/SCSI/HBA Controller
-  - Support for USB Mount as Internal
+  - Support for USB Mount as Internal and External
   - NVMe Cache working
   - Support for Hypervisor
 
@@ -14,6 +14,7 @@
   - Up to 16 Threads
   - Support for SATA Controller
   - No support for RAID/SCSI/HBA Controller
+  - Support for USB Mount as Internal
   - NVMe Cache working
   - Support for Hypervisor 
 
@@ -24,7 +25,7 @@
   - Possible to get i915 (Intel Graphics) working
   - Support for SATA Controller
   - Support for RAID/SCSI/HBA Controller
-  - Support for USB Mount as Internal
+  - Support for USB Mount as Internal and External
   - CPU needs FMA3/MOVBE Instructions
   - NVMe Cache working
   - Support for Hypervisor 
@@ -47,7 +48,7 @@
   - Possible to get Nvidia Graphics working
   - Support for SATA Controller
   - Support for RAID/SCSI/HBA Controller
-  - Support for USB Mount as Internal
+  - Support for USB Mount as Internal and External
   - NVMe Cache working
   - Support for Hypervisor
 
@@ -57,6 +58,7 @@
   - Up to 24 Threads
   - Support for SATA Controller
   - No support for RAID/SCSI/HBA Controller
+  - Support for USB Mount as Internal
   - NVMe Cache working
   - Support for Hypervisor
   - Possible to get i915 working with Community Script (for now), see: [Workarounds](https://github.com/AuxXxilium/AuxXxilium/wiki/Arc:-Notice-&-Workarounds)
