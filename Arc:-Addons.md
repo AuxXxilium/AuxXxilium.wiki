@@ -21,7 +21,7 @@
 * **nvmevolume**: Allow the User to create NVMe Storage Volume
 * **powersched**: Allows to use Timed Power Feature
 * **surveillancepatch**: Patch [Surveillance Station 9.1.2](https://global.synologydownload.com/download/Package/spk/SurveillanceStation/9.1.2-10854/SurveillanceStation-x86_64-9.1.2-10854.spk) on all non DVA Models
-(Feed will reload every hour, needed to bypass Security in DSM)
+(Feed will reload every hour, needed to bypass Security/Timebomb in DSM)
 
 `We need another Bootvolume because of DSM can't boot from NVMe.`
 
