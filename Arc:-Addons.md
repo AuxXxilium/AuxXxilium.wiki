@@ -23,6 +23,4 @@
 * **surveillancepatch**: Patch [Surveillance Station 9.1.2](https://global.synologydownload.com/download/Package/spk/SurveillanceStation/9.1.2-10854/SurveillanceStation-x86_64-9.1.2-10854.spk) on all non DVA Models
 (Feed will reload every hour, needed to bypass Security/Timebomb in DSM)
 
-`We need another Bootvolume because of DSM can't boot from NVMe.`
-
-`To remove an Addon or Extension you need to deselect it in List, rebuild Loader and select "Force Reinstall DSM" in Grub`
+`To remove an Addon you need to deselect it in List, rebuild Loader and select "Force Reinstall DSM" in Grub`
