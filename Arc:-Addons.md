@@ -14,11 +14,11 @@
 ---
 * **amepatch**: Patch for Syno AME (Do not use with Arc Patch)
 * **codecpatch**: Patch for Synocodectool
-* **cpufreqscaling**: Enable CPU Frequency Scaling Function (removed for now, only optical effect)
 * **cpuinfo**: Adds real CPU Informations to Control Panel
-* **drivedbpatch**: Adds your Drives to DriveDB
+* **expands**: Update ca.cert & usb.ids (let us use usb disks as device and not only internal)
+* **hdddb**: Adds your Drives to DSM DriveDB
 * **nvmecache**: Allow the User to create NVMe Cache on DS918+, DS419+, DS719+, DS1019+, DS1621xs+ and RS1619xs+
-* **nvmestorage**: Allow the User to create NVMe Storage
+* **nvmevolume**: Allow the User to create NVMe Storage Volume
 * **powersched**: Allows to use Timed Power Feature
 * **surveillancepatch**: Patch [Surveillance Station 9.1.2](https://global.synologydownload.com/download/Package/spk/SurveillanceStation/9.1.2-10854/SurveillanceStation-x86_64-9.1.2-10854.spk) on all non DVA Models
 (Feed will reload every hour, needed to bypass Security in DSM)
