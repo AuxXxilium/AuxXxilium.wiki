@@ -1,4 +1,4 @@
-I would prefer a classic Raid (Raid 1 or Raid 10) because of Datarescue Options. SHR is also possible but we have no Way to restore the Data if something will went wrong.
+I would prefer a classic Raid (Raid 1 or Raid 10) because of Datarescue Options. SHR is also possible but we have no Way to restore the Data if something went wrong.
 
 <table id="b_12">
 	<tbody><tr>
