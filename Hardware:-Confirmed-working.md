@@ -5,8 +5,8 @@
 ### Ethernet:
   + Marvel FastLinQ / Aquantia AQtion AQC107 / AQC111 / AQC113 (atlantic)
   + Broadcom NetXtreme BCM5719 (tg3)
-  + Intel E1000 / E1000e (e1000 / e1000e)
-  + Intel i211 / i219 / i350 (igb)
+  + Intel i217 / i219 / 825xx (e1000 / e1000e)
+  + Intel i211 / i350 (igb)
   + Intel i225 / i226 (igc)
   + Intel 82599ES SFI/SFP+
   + Realtek R8125 (r8125)
