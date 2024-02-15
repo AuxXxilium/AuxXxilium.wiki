@@ -36,13 +36,12 @@
 ### NVMe:
   + Lexar NM790
   + WD Red SN700
-  + WD Black SN850(X)
+  + WD Black SN770 / SN850(X)
   + WD Blue SN570
-  + WD Black SN770
   + Samsung 970 Evo (Plus)
-  + Samsung 980/980 Pro
+  + Samsung 980 (Pro)
 
 ### GPU:
-  + Intel iGPU: 4th Gen / 7th / 8th Gen (i915) (DSM Platform: apollolake/geminilake)
+  + Intel iGPU: up to 10th Gen (i915) (DSM Platform: apollolake/geminilake)
   + Intel iGPU: up to 13th Gen (i915) (DSM Platform: epyc7002)
   + Nvidia GPU (with Community Package: https://github.com/pdbear/syno_nvidia_gpu_driver
