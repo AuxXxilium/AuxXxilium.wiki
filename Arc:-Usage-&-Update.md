@@ -1,6 +1,6 @@
-### 1G vs 4G Version
+### DSM Installation
 
-There is no difference in Features, only the 3rd Partition is expanded, because of some DNS are blocking Github download and we need to use Syno's Fullimage or you use Offline Mode.
+* DSM will be installed to all Disks in System, at first Installation or later if you create a Storage Pool!
 
 ### Use Display Output
 
