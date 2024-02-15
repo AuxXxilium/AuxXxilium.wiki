@@ -41,5 +41,6 @@
   + Samsung 980/980 Pro
 
 ### GPU
-  + Intel iGPU: 4th Gen / 7th / 8th Gen (i915)
-  + Nvidia GTX 1650 (only Modells without additional Powerplug - https://a.co/d/9uqiqak)
+  + Intel iGPU: 4th Gen / 7th / 8th Gen (i915) (DSM Platform: apollolake/geminilake)
+  + Intel iGPU: up to 13th Gen (i915) (DSM Platform: epyc7002)
+  + Nvidia GPU (with Community Package: https://github.com/pdbear/syno_nvidia_gpu_driver
