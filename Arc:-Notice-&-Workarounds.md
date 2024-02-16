@@ -1,5 +1,5 @@
 ### First boot
-  + The first boot after DSM installation can take up to 20 minutes. So stay patient. 
+  + The first boot after DSM installation can take up to 20 minutes. So stay patient.
 
 ### Network:
   + If you have an issue that your DSM is not shown in Network: Switch LKM "prod" or "dev" both can work, depends on Hardware.
