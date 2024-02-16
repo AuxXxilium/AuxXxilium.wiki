@@ -1,6 +1,7 @@
 ### DSM Installation
 
 * DSM will be installed to all Disks in System, at first Installation or later if you create a Storage Pool!
+* It is not possible to install DSM to a specified Disk if you connect more Disks!
 
 ### Use Display Output
 
