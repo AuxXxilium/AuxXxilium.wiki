@@ -11,6 +11,11 @@
   + If your SAS Disks are not detected: Make sure your Disks use 512e or 4kn Blocksize.
   + Disks need a unique Serial, this can cause Issues with Raid Controller. Best to use HBA and avoid using LSI Logic SAS in Hypervisor.
 
+### USB Mount (only nonDT):
+  + false = USB Device as Device
+  + true = USB Device as Internal
+  + Force USB Mount = Force USB Ports as Internal
+
 ### HP Systems:
   + If you have an issue that your DSM is not booting correctly: Set Directboot to "true". (Some HP Systems(Mostly HP Microserver will only work with Directboot.)
   + If you use a HP P420i Controller -> https://www.youtube.com/watch?v=JuaezJd4C3I
