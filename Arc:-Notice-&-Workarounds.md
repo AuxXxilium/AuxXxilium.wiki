@@ -13,7 +13,7 @@
 
 ### USB Mount (only nonDT):
   + false = USB Device as Device
-  + true = USB Device as Internal
+  + true = USB Device as Internal (If supported)
   + Force USB Mount = Force USB Ports as Internal
 
 ### HP Systems:
