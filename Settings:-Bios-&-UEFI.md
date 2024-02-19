@@ -1,5 +1,6 @@
 ### Important for Native Installation
 
+  - Reset Bios/UEFI to default
   - Set onboard SATA Controller to AHCI Mode
   - Disable Fastboot/Quiet Boot
   - Disable Secure Boot
