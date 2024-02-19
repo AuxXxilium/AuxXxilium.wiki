@@ -9,7 +9,6 @@
 ### Recommended for Native Installation
 
   - Use UEFI (if possible)
-  - Enable IOMMU
   - Disable C1E Support
   - Disable all unused Devices - DSM only can handle 8 PCI Strings
 
@@ -31,5 +30,5 @@
 
 ### If you have Problems with VMM
 
-  - Disable Intel VT-d or AMD IOMMU
   - Enable Vanderpool / SVM / VT-x / AMD-V
+  - Possible you have to disable, but not needed on every System: Intel VT-d or AMD IOMMU
