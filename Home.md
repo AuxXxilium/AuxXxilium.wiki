@@ -16,7 +16,7 @@ To use this project, download the latest image available and burn it to a USB st
 
 * x64 capable CPU
 * DHCP Server necessary
-* Min 1 Sata/SAS Drive for System installation (Because DSM can't boot from NVMe, atm.)
+* Min 1 Sata/SAS Drive for System installation (or you can try NVMe Install Addon - Use at own risk)
 * Max 8 Drives per Storagecontroller
 * Max 26 Drives per System
 * Max 8 NIC per System
