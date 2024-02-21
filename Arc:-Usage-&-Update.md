@@ -26,7 +26,7 @@
 * All Subversions have to be lower or equal to Arc Release. ( Arc 23.11.1 and Addons 23.10.28 -> working / Arc 23.11.1 and Addons 23.11.4 -> not working)
 * It is possible to restore your Config in Loader, but not all Versions work with new Loader.
 * If you have activated hardware encryption, you will loose your hardware key for encryption.
-* If you switch from a non `-next` Release to a `-next` Release, you need to do a `DSM force Reinstall`.
+* If you Update from a pre 24.2.1 Release, you need to do a `DSM force Reinstall`.
 
 ### DSM Update
 
