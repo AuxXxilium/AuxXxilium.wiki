@@ -1,21 +1,21 @@
 ### First boot
 * The first boot after DSM installation can take up to 20 minutes. So stay patient.
 
-### Network:
+### Network
 * If you have an issue that your DSM is not shown in Network: Switch LKM "prod" or "dev" both can work, depends on Hardware.
 * If you don’t get an ip while boot, shut down and power on Device. (do not restart and check that fastboot/silentboot is disabled)
 * If you encounter issues with Syno Connection, disable IPv6 and DoT / DoH.
 * If you use Realtek Chips, go to Modules in Arc and deselect one of r8168 / r8169 / r8169_lk ... - Build and boot again.
 
-### Disks:
+### Disks
 * If your SAS Disks are not detected: Make sure your Disks use 512e or 4kn Blocksize.
 * Disks need a unique Serial, this can cause Issues with Raid/SCSI Controller. Best to use HBA and avoid using LSI Logic SAS in Hypervisor.
 
-### USB Mount (only nonDT):
+### USB Mount (only nonDT)
 * false = USB Device as Device (Default)
 * true = USB Device as Internal (If supported)
 
-### HP Systems:
+### HP Systems
 * If you have an issue that your DSM is not booting correctly: Set Directboot to "true". (Some HP Systems(Mostly HP Microserver will only work with Directboot.)
 * If you use a HP P420i Controller -> https://www.youtube.com/watch?v=JuaezJd4C3I
 
