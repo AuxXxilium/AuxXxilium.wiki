@@ -7,10 +7,6 @@
 * The DSM kernel is only compatible with SATA Controller, not HBA/Raid/etc. For Device-Tree Models (DT) SATA Controller are working, HBA/Raid Controller are in experimental Stage. For nonDT Models, other Type of Controller (like HBA/Raid/SCSI Controller) may work.
 * Arc will not run (now and in Future) on every Hardware. Every Module/Driver must be ported to get Support of this Device. Some Vendor(like Realtek) are not well supported by Linux or the Source is very old.
 
-## Use Arc Loader
-
-To use this project, download the latest image available and burn it to a USB stick or SATA disk-on-module. Set the PC to boot from the burned media and follow the informations on the screen. When booting, the user can call the "arc.sh" command from the computer itself, access via SSH. You can also use the virtual terminal (ttyd) by typing the address provided on the screen (http://(ip):7681). The loader will automatically increase the size of the last partition and use this space as cache if it is larger than 2GB.
-
 ## Limitations
 
 * x64 capable CPU
