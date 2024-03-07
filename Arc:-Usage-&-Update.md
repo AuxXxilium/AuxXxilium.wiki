@@ -1,6 +1,6 @@
 ## Use Arc Loader
 
-To use this project, download the latest Image available and 'burn' it to a `USB Stick` or `virtual SATA Disk 0:0 in Hypervisor`. Set first Bootdevice in Bios to match the Bootmedia and follow the informations on the screen. When booting, the user can call the "arc.sh" command from the computer itself, access via SSH. You can also use the virtual terminal (ttyd) by typing the address provided on the screen `http://(IP):7681`. The loader will automatically increase the size of the last partition and use this space as cache if it is larger than 2GB.
+To use this project, download the latest Image available and 'burn' it to a `USB Stick` or `virtual SATA Disk 0:0 in Hypervisor`. Set first Bootdevice in Bios to match the Bootmedia and follow the Informations on the screen. When booting, the user can call the "arc.sh" command from the computer itself, access via SSH. You can also use the virtual Terminal (ttyd) by typing the Address provided on the Screen `http://(IP):7681`. The loader will automatically increase the Size of the last Partition and use the free Space as Cache.
 
 ### DSM Installation
 
