@@ -49,4 +49,5 @@
   - USB Storage as External
   - Possible to use Custom Kernel (Switch in Loader)
 
+
 * Some Nvidia Graphics are working out of the Box. If not, you can use every Platform and [Community Package](https://github.com/AuxXxilium/AuxXxilium/wiki/Arc:-Notice-&-Workarounds#nvidia-gpu).
