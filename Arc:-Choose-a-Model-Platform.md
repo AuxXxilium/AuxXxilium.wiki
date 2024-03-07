@@ -1,6 +1,6 @@
 ### All Platforms
-  - Support for SATA Controller
-  - NVMe Cache working
+`  - Support for SATA Controller`
+  `- NVMe Cache working`
 
 ### broadwell / broadwellnk / broadwellnkv2 / broadwellnkbap - nonDT
 
