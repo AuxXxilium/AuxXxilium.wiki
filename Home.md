@@ -1,12 +1,11 @@
 # Welcome to Wiki for Arc Loader
 
 ## Important
-
-- It is highly recommended to use a fast USB flash drive (USB 3.0 or better) otherwise you will get a kernel panic.
-- You must have at least 4GB of RAM, both in Native/Baremetal and VMs.
-- Upgrade DSM 6 to DSM 7 can cause some Issue, please use clean Disks for DSM 7 (Partition Layout and Size changed).
-- The DSM kernel is compatible with SATA ports, not SAS/SCSI/etc. For Device-Tree Models (DT) SATA Controller will work, SAS is in experimental Stage. For non DT Models, other Type of Controller (HBA, Raid or SCSI Controller) may work.
-- Arc will not run (now and in Future) on every Hardware. Every Module/Driver must be ported to get Support of this Device. Some Vendor(like Realtek) are not well supported by Linux or the Source is very old.
+* It is highly recommended to use a fast USB flash drive (USB 3.0 or better) otherwise you will get a kernel panic.
+* You must have at least 4GB of RAM, both in Native/Baremetal and VMs.
+* Upgrade DSM 6 to DSM 7 can cause some Issue, please use clean Disks for DSM 7 (Partition Layout and Size changed).
+* The DSM kernel is compatible with SATA ports, not SAS/SCSI/etc. For Device-Tree Models (DT) SATA Controller will work, SAS is in experimental Stage. For non DT Models, other Type of Controller (HBA, Raid or SCSI Controller) may work.
+* Arc will not run (now and in Future) on every Hardware. Every Module/Driver must be ported to get Support of this Device. Some Vendor(like Realtek) are not well supported by Linux or the Source is very old.
 
 ## Use Arc Loader
 
