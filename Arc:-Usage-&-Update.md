@@ -37,17 +37,3 @@ To use this project, download the latest Image available and 'burn' it to a `USB
 * You can Update to every new Version of DSM until the Buildnumber will not change, without Loader Update.
 
 `Note: All build later than 23.10.1b have livepatching - If a new DSM Version is found and your Loader doesn’t support it, the Loader will try to get latest source from Github. If there is no Update at this time, you only have to wait for the new files and boot again. `
-
-### New Options since 24.3.26
-
-**In DSM Junior (Install) and Recovery Mode you should be able to use the following commands:**
-* http://ip/webman/clean_system_disk.cgi <- Clean System Disk (Logs and Update Files)
-* http://ip/webman/reboot_to_loader.cgi <- Reboot to Config Mode
-* http://ip/webman/get_logs.cgi <- To get Bootlog
-
-**In Recovery Mode you can additionally choose:**
-* http://ip:7304/ <- Fileexplorer
-
-**In Config Mode you can choose:**
-* http://ip:7681/ <- WebTerminal Access
-* http://ip:7304/ <- Fileexplorer
