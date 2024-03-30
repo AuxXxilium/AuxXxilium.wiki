@@ -17,6 +17,7 @@
 
 ### nVidia GPU
 * This should work for the most Systems: https://github.com/pdbear/syno_nvidia_gpu_driver
+* Check for working GPU `nvidia-smi`
 
 ### SA6400 and i915
 * i915 Modules are builtin for up to 13th Gen. So try this first.
