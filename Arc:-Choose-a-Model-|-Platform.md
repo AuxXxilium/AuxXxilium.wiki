@@ -48,6 +48,7 @@
 * Experimental for RAID/SCSI/HBA Controller
 * USB Storage as External
 * Possible to use Custom Kernel (Switch in Loader)
+* Possible to use NVMe only need Addon)
 
 `* Some Nvidia Graphics are working out of the Box.`
 If not, you can use every Platform and [Community Package](https://github.com/AuxXxilium/AuxXxilium/wiki/Arc:-Notice-&-Workarounds#nvidia-gpu).
