@@ -2,12 +2,19 @@
 * Support for SATA Controller
 * NVMe Cache working
 
-### broadwell / broadwellnk / broadwellnkv2 / broadwellnkbap - nonDT
+### broadwell / broadwellnk - nonDT
 
 * Hardwaresupport for Intel (may work on AMD eq. HP Microserver Gen7)
-* Up to 16 Threads (broadwell) / 24 Threads (others)
+* Up to 16 Threads (broadwell) / 24 Threads (broadwellnk)
 * Support for RAID/SCSI/HBA Controller
 * USB Storage as Internal or External
+
+### broadwellnkv2 - DT
+
+* Hardwaresupport for Intel (may work on AMD eq. HP Microserver Gen7)
+* 24 Threads
+* Experimental support for RAID/SCSI/HBA Controller
+* USB Storage as External
 
 ### r1000 / v1000 - DT
 
