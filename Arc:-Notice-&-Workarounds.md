@@ -30,7 +30,7 @@
 
 ![Screenshot 2023-12-19 225533](https://github.com/AuxXxilium/AuxXxilium/assets/67025065/8d42c3ed-9c3b-498d-8e99-48344b56d738)
 
-### New Options since 24.3.26 (To use these, it is possible that you have to clean your browser cache)
+### New Options > 24.3.26 (To use these, it is possible that you have to clean your browser cache)
 
 **In Recovery Mode you can choose:**
 * http://ip:5000/web_index.html <- Mixed Mode with Webterminal and Fileexplorer
@@ -44,3 +44,8 @@
 * http://ip/webman/clean_system_disk.cgi <- Clean System Disk (Logs and Update Files)
 * http://ip/webman/reboot_to_loader.cgi <- Reboot to Config Mode
 * http://ip/webman/get_logs.cgi <- To get Bootlog
+
+### Hibernation / HDD Sleep:
+* Statement from Synology Support to Hdd Hibernation:
+
+`We actually recommend turning off hibernation, as the constant sleeping and waking of the drives can cause more wear and tear on the drives, and NAS class or higher drives are designed to run 24/7.`
