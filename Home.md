@@ -5,7 +5,7 @@
 * You must have at least 4GB of RAM, both in Native/Baremetal and VMs.
 * Upgrade DSM 6 to DSM 7 can cause some Issue, please use clean Disks for DSM 7 (Partition Layout and Size changed).
 * The DSM kernel is only compatible with SATA Controller, not HBA/Raid/etc. For Device-Tree Models (DT) SATA Controller are working, HBA/Raid Controller are in experimental Stage. For nonDT Models, other Type of Controller (like HBA/Raid/SCSI Controller) may work.
-* Arc will not run (now and in Future) on every Hardware. Every Module/Driver must be ported to get Support of this Device. Some Vendor(like Realtek) are not well supported by Linux or the Source is very old.
+* Arc will not run (now and in Future) on every Hardware. Every Module/Driver must be ported to get Support for this Device. Some Vendor(like Realtek) are not well supported by Linux or the Source is very old.
 
 ## Limitations
 
