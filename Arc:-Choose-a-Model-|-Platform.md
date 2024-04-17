@@ -1,3 +1,6 @@
+### Notice
+`Not every Model will run on every Hardware`
+
 ### All Platforms
 * Support for SATA Controller
 * NVMe Cache working
