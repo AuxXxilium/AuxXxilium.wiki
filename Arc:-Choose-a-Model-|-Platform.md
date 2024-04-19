@@ -1,7 +1,7 @@
 ### Notice
-`Not every Model will run on every Hardware!
+`Not every Model will run on every Hardware!`
 
-If you select a nonDT Model - you need to rebuild Loader after you changed Disks/Drive amount.`
+`If you select a nonDT Model - you need to rebuild Loader after you changed Disks/Drive amount.`
 
 ### All Platforms
 * Support for SATA Controller
