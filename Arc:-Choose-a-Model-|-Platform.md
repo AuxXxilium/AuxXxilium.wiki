@@ -16,14 +16,16 @@
 
 * Hardwaresupport for Intel (may work on AMD eq. HP Microserver Gen7)
 * 24 Threads
-* Experimental support for RAID/SCSI/HBA Controller
+* Support for HBA Controller
+* No Support for RAID/SCSI Controller
 * USB Storage as External
 
 ### r1000 / v1000 - DT
 
 * Hardwaresupport for AMD (may work on Intel)
 * Up to 16 Threads
-* Experimental support for RAID/SCSI/HBA Controller
+* Support for HBA Controller
+* No Support for RAID/SCSI Controller
 * USB Storage as External
 
 ### apollolake - nonDT
@@ -39,7 +41,8 @@
 * Hardwaresupport for Intel (may work on AMD)
 * Up to 8 Threads
 * Possible to get i915 (Intel Graphics up to 10th Gen) working
-* Experimental support for RAID/SCSI/HBA Controller
+* Support for HBA Controller
+* No Support for RAID/SCSI Controller
 * USB Storage as External
 
 ### denverton* - nonDT
@@ -55,7 +58,8 @@
 * Hardwaresupport for AMD (working on most Intel)
 * Up to 24 Threads (Up to 128 Threads with Custom Kernel)
 * Possible to get i915 (Intel Graphics up to 13th Gen) working
-* Experimental for RAID/SCSI/HBA Controller
+* Support for HBA Controller
+* No Support for RAID/SCSI Controller
 * USB Storage as External
 * Possible to use Custom Kernel (Switch in Loader)
 * Possible to use NVMe only (need Addon)
