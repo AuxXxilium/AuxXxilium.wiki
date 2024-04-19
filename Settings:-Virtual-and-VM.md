@@ -13,6 +13,7 @@
   - Networking - vSwitch - Edit - Security - MAC address changes - ACCEPT
   - Networking - vSwitch - Edit - Security - Allow forged transmits - ACCEPT
   - For VMM, Container, Docker: Networking - vSwitch - Edit - Security - Promiscuous mode - ACCEPT
+  - Disable Swap Systemwide in ESXi Settings: Host - Manage - Swap - Enabled - NO
 
 ### Open VM Tools for ESXi
 
