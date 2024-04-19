@@ -11,6 +11,14 @@
 * If your SAS Disks are not detected: Make sure your Disks use 512e or 4kn Blocksize.
 * Disks need a unique Serial, this can cause Issues with Raid/SCSI Controller. Best to use HBA and avoid using LSI Logic SAS in Hypervisor.
 
+### TRIM / Deduplication
+* To force enable TRIM and Deduplication, go to: Arc - Advanced Section - Synoinfo - Add optimized Synoinfo
+
+### Hibernation / HDD Sleep:
+* Statement from Synology Support to Hdd Hibernation:
+
+`We actually recommend turning off hibernation, as the constant sleeping and waking of the drives can cause more wear and tear on the drives, and NAS class or higher drives are designed to run 24/7.`
+
 ### HP Systems
 * If you have an issue that your DSM is not booting correctly: Set Directboot to "true". (Some HP Systems(Mostly HP Microserver will only work with Directboot.)
 * If you use a HP P420i Controller -> https://www.youtube.com/watch?v=JuaezJd4C3I
@@ -44,8 +52,3 @@
 * http://ip/webman/clean_system_disk.cgi <- Clean System Disk (Logs and Update Files)
 * http://ip/webman/reboot_to_loader.cgi <- Reboot to Config Mode
 * http://ip/webman/get_logs.cgi <- To get Bootlog
-
-### Hibernation / HDD Sleep:
-* Statement from Synology Support to Hdd Hibernation:
-
-`We actually recommend turning off hibernation, as the constant sleeping and waking of the drives can cause more wear and tear on the drives, and NAS class or higher drives are designed to run 24/7.`
