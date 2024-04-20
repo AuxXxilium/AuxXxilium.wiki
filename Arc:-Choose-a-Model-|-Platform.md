@@ -5,13 +5,13 @@
 
 ### All Platforms
 * Support for SATA Controller
-* Support for HBA Controller
 * NVMe Cache working
 
 ### broadwell / broadwellnk - nonDT
 
 * Hardwaresupport for Intel (may work on AMD eq. HP Microserver Gen7)
 * Up to 16 Threads (broadwell) / 24 Threads (broadwellnk)
+* Support for HBA Controller
 * Support for RAID/SCSI Controller
 * USB Storage as Internal or External
 
@@ -34,6 +34,7 @@
 * Hardwaresupport for Intel (may work on AMD)
 * Up to 8 Threads
 * Possible to get i915 (Intel Graphics up to 10th Gen) working
+* Support for HBA Controller
 * Support for RAID/SCSI Controller
 * USB Storage as Internal or External
 
@@ -49,6 +50,7 @@
 
 * Hardwaresupport for Intel (may work on AMD)
 * Up to 16 Threads
+* Support for HBA Controller
 * Support for RAID/SCSI Controller
 * USB Storage as Internal or External
 * CPU need FMA3/MOVBE Instructions
@@ -58,6 +60,7 @@
 * Hardwaresupport for AMD (working on most Intel)
 * Up to 24 Threads (Up to 128 Threads with Custom Kernel)
 * Possible to get i915 (Intel Graphics up to 13th Gen) working
+* Support for HBA Controller
 * No Support for RAID/SCSI Controller
 * USB Storage as External
 * Possible to use Custom Kernel (Switch in Loader)
