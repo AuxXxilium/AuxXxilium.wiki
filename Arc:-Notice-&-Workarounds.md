@@ -3,7 +3,7 @@
 
 ### Network
 * If you have an issue that your DSM is not shown in Network: Switch LKM "prod" or "dev" both can work, depends on Hardware.
-* If you don’t get an ip while boot, shut down and power on Device. (do not restart and check that fastboot/silentboot is disabled)
+* If you don’t get an ip while boot, shut down and power on (not restart) Device. Check for fastboot/silentboot is disabled.
 * If you encounter issues with Syno Connection, disable IPv6 and DoT / DoH.
 
 ### Disks
