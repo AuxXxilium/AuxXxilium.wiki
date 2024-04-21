@@ -18,7 +18,8 @@
 * **cpuinfo**: Adds real CPU Informations to Control Panel
 * **expands**: Update ca.cert & usb.ids
 * **hdddb**: Adds your Drives to DSM DriveDB
-* **i915**: Patch i915 Modul for some Intel iGPU (For Apollolake & Geminilake Models)
+* **hostspatch**: Prevent DSM from calling Home, can break Syno Services
+* **i915**: Patch i915 Modul for some Intel iGPU (Only Apollolake & Geminilake Models)
 * **nvmecache**: Allow the User to create NVMe Cache on DS918+, DS419+, DS719+, DS1019+, DS1621xs+ and RS1619xs+
 * **nvmevolume**: Allow the User to create NVMe Storage Volume
 * **nvmesystem**: Allow the User to create NVMe Storage Volume on SA6400 (Support NVMe only, but need 2 NVMe Disks)
