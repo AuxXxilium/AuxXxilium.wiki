@@ -4,7 +4,7 @@
 ### Network
 * If you have an issue that your DSM is not shown in Network: Switch LKM "prod" or "dev" both can work, depends on Hardware.
 * If you don’t get an ip while boot, shut down and power on (not restart) Device. Check for fastboot/silentboot is disabled.
-* If you encounter issues with Syno Connection, disable IPv6 and DoT / DoH.
+* If you encounter issues with Syno Connection or DSM Installation, disable IPv6 and DoT / DoH.
 
 ### Disks
 * If your SAS Disks are not detected: Make sure your Disks use 512e or 4kn Blocksize.
