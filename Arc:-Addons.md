@@ -1,6 +1,8 @@
 ### Addons
 
-`>>>Make sure you only select these additional Addons you need.<<<`
+`>>>Make sure you only select additional Addons you need.<<<`
+
+`Note: Some App specific Patches need a reboot after App Installation to apply.`
 
 * **disks**: Patches Syno Storage Map to match your Config (always selected)
 * **eudev**: Eudev Daemon - to get your Devices working (always selected)
@@ -14,7 +16,7 @@
 * **codecpatch**: Patch for Synocodectool
 * **console**: Add Console Output for DSM (atm removed)
 * **cpuinfo**: Adds real CPU Informations to Control Panel
-* **expands**: Update ca.cert & usb.ids (let us use usb disks as device and not only internal)
+* **expands**: Update ca.cert & usb.ids
 * **hdddb**: Adds your Drives to DSM DriveDB
 * **i915**: Patch i915 Modul for some Intel iGPU (For Apollolake & Geminilake Models)
 * **nvmecache**: Allow the User to create NVMe Cache on DS918+, DS419+, DS719+, DS1019+, DS1621xs+ and RS1619xs+
