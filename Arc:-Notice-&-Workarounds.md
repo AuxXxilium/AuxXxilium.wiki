@@ -18,6 +18,8 @@
 
 `We actually recommend turning off hibernation, as the constant sleeping and waking of the drives can cause more wear and tear on the drives, and NAS class or higher drives are designed to run 24/7.`
 
+Possible this will help: [Syno Tutorial](https://kb.synology.com/en-au/DSM/tutorial/What_stops_my_Synology_NAS_from_entering_System_Hibernation#:~:text=Your%20Synology%20NAS%20cannot%20hibernate,temporarily%20for%20read%2Fwrite%20operations)
+
 ### HP Systems
 * If you have an issue that your DSM is not booting correctly: Set Directboot to "true". (Some HP Systems(Mostly HP Microserver will only work with Directboot.)
 * If you use a HP P420i Controller -> https://www.youtube.com/watch?v=JuaezJd4C3I
