@@ -44,4 +44,4 @@
 ### GPU:
   + Intel iGPU: up to 10th Gen (i915) (DSM Platform: apollolake/geminilake)
   + Intel iGPU: up to 13th Gen (i915) (DSM Platform: epyc7002)
-  + Nvidia GPU (with Community Package: https://github.com/pdbear/syno_nvidia_gpu_driver
+  + Nvidia GPU (with Community Package: https://github.com/pdbear/syno_nvidia_gpu_driver)
