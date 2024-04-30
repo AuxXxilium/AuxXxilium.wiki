@@ -9,7 +9,8 @@
 ### Recommended for Native Installation
 
   - Use UEFI (if possible)
-  - Disable C1E Support
+  - Enable ACPI Support but disable C1E Support (We need this for CPU Frequency Scaling)
+  - Set CPU Power/Performance Mode to OS Controlled (if possible)
   - Disable all unused Devices - DSM only can handle 8 PCI Strings
 
 ---
