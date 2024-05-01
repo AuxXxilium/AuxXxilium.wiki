@@ -21,7 +21,7 @@ To use this project, download the latest Image available and 'burn' it to a `USB
 
 ### Reboot to Arc from DSM
 
-* Reboot to Loader from DSM `loader-reboot.sh config` or `/usr/sbin/loader-reboot.sh config`.
+* Reboot to Loader from DSM `loader-reboot.sh config` or `/usr/bin/loader-reboot.sh config`.
 
 ### Arc Update
 
