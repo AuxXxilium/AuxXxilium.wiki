@@ -1,6 +1,10 @@
 ### First boot
 * The first boot after DSM installation can take up to 20 minutes. So stay patient.
 
+### AME Workaround (If Arc Patch isn't working)
+* Select random Serial/Mac while config Model
+* Add Amepatch and codecpatch to get AME working.
+
 ### Network
 * If you don’t get an ip while boot, shut down and power on (not restart) Device. Check for fastboot/silentboot is disabled.
 * If you encounter issues with Syno Connection or DSM Installation, disable IPv6 and DoT / DoH.
