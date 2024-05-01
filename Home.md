@@ -16,4 +16,4 @@
 * Max 26 Drives per System
 * Max 8 NIC per System
 * Max 1 USB NIC per System
-* If you use "Arc Patch" you can only use each Model once in if you plan to use CMS.
+* If you use "Arc Patch" you can only use each Model once in your Account.
