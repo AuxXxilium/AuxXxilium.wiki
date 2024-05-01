@@ -14,9 +14,6 @@
 * If your SAS Disks are not detected: Make sure your Disks use 512e or 4kn Blocksize.
 * Disks need a unique Serial, this can cause Issues with Raid/SCSI Controller. Best to use HBA and avoid using LSI Logic SAS in Hypervisor.
 
-### Disks: TRIM / Deduplication
-* To force enable TRIM and Deduplication, go to: Arc - Advanced Section - Synoinfo - Add optimized Synoinfo
-
 ### Disks: Hibernation / HDD Sleep
 * Statement from Synology Support to Hdd Hibernation:
 
