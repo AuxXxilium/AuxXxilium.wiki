@@ -2,7 +2,7 @@
 * The first boot after DSM installation can take up to 20 minutes. So stay patient.
 
 ### AME Workaround (If Arc Patch isn't working)
-* Select random Serial/Mac while config Model
+* Select random Serial/Mac while configure Model
 * Add Amepatch and codecpatch to get AME working.
 * In this case you will loose QC Functions.
 
