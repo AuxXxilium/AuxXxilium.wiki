@@ -1,15 +1,6 @@
 ### First boot
 * The first boot after DSM installation can take up to 20 minutes. So stay patient.
 
-### AME Workaround (If Arc Patch isn't working)
-* Select random Serial/Mac while configure the Loader
-* Add Amepatch and codecpatch to get AME working.
-* In this case you will loose QC Functions.
-
-### QC Workaround
-* Select Arc Patch and Build
-* It is possible that you will not be able to use AME (on SA6400).
-
 ### Network
 * If you don’t get an ip while boot, shut down and power on (not restart) Device. Check for fastboot/silentboot is disabled.
 * If you encounter issues with Syno Connection or DSM Installation, disable IPv6 and DoT / DoH.
