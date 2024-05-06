@@ -6,6 +6,7 @@ To use this project, download the latest Image available and 'burn' it to a `USB
 
 * DSM will be installed to all Disks in System, at first Installation or later if you create a Storage Pool!
 * It is not possible to install DSM to a specified Disk if you connect more Disks!
+* If your Installation fails with a message like "... open TCP Port 23 ..." check your [Portmap](https://github.com/AuxXxilium/AuxXxilium/wiki/Arc:-Loader-SataPortMap-&-SataRemap).
 
 ### Use Display Output
 
