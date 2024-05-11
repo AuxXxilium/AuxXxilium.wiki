@@ -1,16 +1,16 @@
 ## ========== Main ==========
-* Choose Model (Model for DSM)
-* Build Loader (Build Bootloader for DSM)
-* Boot Loader (Boot to DSM)
+* **Choose Model** (Model for DSM)
+* **Build Loader** (Build Bootloader for DSM)
+* **Boot Loader **(Boot to DSM)
 
 ## ========== Info ==========
-* Sysinfo (Systeminformations)
-* Networkdiag (Network Diagnostic)
+* **Sysinfo** (Systeminformations)
+* **Networkdiag** (Network Diagnostic)
 
 ## ========= System =========
 ### ========== Arc ==========
-* DSM Addons (Addons for DSM)
-* DSM Modules (Modules/Driver for DSM)
+* **DSM Addons** (Addons for DSM)
+* **DSM Modules** (Modules/Driver for DSM)
 * DSM Version (DSM Version selection)
 * DSM Network Mode (Network Settings for DSM)
 * DSM Storage Map (Storage Map for DSM)
