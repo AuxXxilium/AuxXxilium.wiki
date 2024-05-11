@@ -36,18 +36,3 @@ Possible this will help: [Syno Tutorial](https://kb.synology.com/en-au/DSM/tutor
 * Check the output of ssh commands: `lspci -nnk` (Your iGPU should have Device Class [0300] | `lsmod` look for i915 is loaded | `cat /dev/dri` there should be some output | `dmesg | grep i915`
 
 ![Screenshot 2023-12-19 225533](https://github.com/AuxXxilium/AuxXxilium/assets/67025065/8d42c3ed-9c3b-498d-8e99-48344b56d738)
-
-### New Options > 24.3.26 (To use these, it is possible that you have to clean your browser cache)
-
-**In Recovery Mode you can choose:**
-* http://ip:5000/web_index.html <- Mixed Mode with Webterminal and Fileexplorer
-* http://ip:7681/ <- WebTerminal Access
-* http://ip:7304/ <- Fileexplorer
-* http://ip/webman/clean_system_disk.cgi <- Clean System Disk (Logs and Update Files)
-* http://ip/webman/reboot_to_loader.cgi <- Reboot to Config Mode
-* http://ip/webman/get_logs.cgi <- To get Bootlog
-
-**In Config Mode you can choose:**
-* http://ip/webman/clean_system_disk.cgi <- Clean System Disk (Logs and Update Files)
-* http://ip/webman/reboot_to_loader.cgi <- Reboot to Config Mode
-* http://ip/webman/get_logs.cgi <- To get Bootlog
