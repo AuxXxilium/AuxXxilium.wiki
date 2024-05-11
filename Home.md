@@ -9,7 +9,7 @@
 
 ## Limitations
 
-* x64 capable CPU
+* x64 / x86-64 / amd64 capable CPU
 * DHCP Server necessary
 * Min 1 Sata/SAS Drive for System installation
 * Max 8 Drives per Storagecontroller
