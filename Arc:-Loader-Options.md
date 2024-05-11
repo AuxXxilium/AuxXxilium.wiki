@@ -17,5 +17,5 @@
 * Set Arc - Advanced - Direct Boot - "true"
 * Only use if you have problems to start the DSM
 * Only use if your Hardware will not be found while boot to DSM
-* Only use if you have other problems while booting (especially on HP Clients and Microserver)
+* Only use if you have other problems while booting
 * Make sure you have rebuilded the Loader after setting Direct Boot to true.
