@@ -1,6 +1,6 @@
 ### AME Workaround (If Arc Patch isn't working)
 * Select random Serial/Mac while configure the Loader
-* Add amepatch and codecpatch to get AME working.
+* Add "amepatch" and "codecpatch" to get AME working.
 * In this case you will loose QC Functions.
 
 ### QC Workaround
