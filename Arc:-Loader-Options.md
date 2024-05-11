@@ -1,7 +1,6 @@
 ### USB Mount (only nonDT)
 * false = USB Device as Device (Default)
-* true = USB Device as Internal (If supported)
-* force = USB Device are Forced to Load as Internal
+* true = USB Device as Internal
 
 ### Cmdline Options
 * disable_mtrr_trim (Disables kernel trim any uncacheable memory out.)
