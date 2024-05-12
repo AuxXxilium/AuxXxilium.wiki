@@ -2,6 +2,13 @@
 * false = USB Device as Device (Default)
 * true = USB Device as Internal
 
+If this will not work - Go to Synoinfo Section in Arc Config Mode and add these:
+* synoinfo.maxdisks "26" 
+* synoinfo.usbportcfg "0x00" 
+* synoinfo.esataportcfg "0x00"
+* synoinfo.internalportcfg "0x3ffffff"
+
+
 ### Cmdline Options
 * disable_mtrr_trim (Disables kernel trim any uncacheable memory out.)
 * intel_idle.max_cstate=1 (Set the maximum C-state depth allowed by the intel_idle driver.)
