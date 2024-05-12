@@ -11,7 +11,7 @@
 
 * x64 / x86-64 / amd64 capable CPU
 * DHCP Server necessary
-* Min 1 Sata/SAS Drive for System installation
+* Min 1 Sata/SAS Drive for System installation (Except SA6400 with nvmesystem Addon)
 * Max 8 Drives per Satacontroller
 * Max 26 Drives per System
 * Max 8 NIC per System
