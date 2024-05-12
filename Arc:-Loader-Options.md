@@ -3,10 +3,10 @@
 * true = USB Device as Internal
 
 If this will not work - Go to Synoinfo Section in Arc Config Mode and add these:
-* synoinfo.maxdisks "26" 
-* synoinfo.usbportcfg "0x00" 
-* synoinfo.esataportcfg "0x00"
-* synoinfo.internalportcfg "0x3ffffff"
+* maxdisks "26" 
+* usbportcfg "0x00" 
+* esataportcfg "0x00"
+* internalportcfg "0x3ffffff"
 
 
 ### Cmdline Options
