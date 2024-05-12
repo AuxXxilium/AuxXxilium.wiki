@@ -12,7 +12,7 @@
 * x64 / x86-64 / amd64 capable CPU
 * DHCP Server necessary
 * Min 1 Sata/SAS Drive for System installation
-* Max 8 Drives per Storagecontroller
+* Max 8 Drives per Satacontroller
 * Max 26 Drives per System
 * Max 8 NIC per System
 * Max 1 USB NIC per System
