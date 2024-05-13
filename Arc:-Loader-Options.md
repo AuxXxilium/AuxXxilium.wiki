@@ -1,6 +1,6 @@
 ### USB Mount (only nonDT)
-* if connected while boot -> usb drive will be mounted as internal
-* if not connected while boot -> usb drive will be mounted as external
+* connected while boot -> usb drive will be mounted as internal
+* not connected while boot -> usb drive will be mounted as external
 
 If this will not work - Go to Synoinfo Section in Arc Config Mode and add these:
 * maxdisks "26" 
