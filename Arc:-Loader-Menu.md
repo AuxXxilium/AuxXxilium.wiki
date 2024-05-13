@@ -37,7 +37,6 @@
 * **Change DSM Password** - (Change Userpassword for DSM Login)
 * **Kernel: official / custom** - (Only SA6400 - use custom Kernel)
 * **Hotplug: true / false** - (Only DT - Enable Hotplug for Disks and supported Controller)
-* **Mount USB Drives: true / false** - (Only nonDT - Mount USB Drives as internal Storage)
 * **IPv6 Support: true / false** - (Enable or disable IPv6 support while boot)
 * **Official Driver Priority: true / false**
 * **eMMC Boot Support: true / false** - (Enable or disable boot from eMMC)
