@@ -9,8 +9,9 @@
 * **localrss**: Local RSS Server for DSM Installation (always selected)
 * **misc**: Utilities we need (always selected)
 * **wol**: WOL enable Wake on LAN (always selected)
+* **acpid**: ACPI Daemon - to use ACPI Features (always selected)
+* **updatenotify**: Notify User inside DSM if Arc Update is available (always selected)
 ---
-* **acpid**: ACPI Daemon - to use ACPI Features
 * **amepatch**: Patch for Syno AME (Don't use with Arc Patch)
 * **bootwait**: Checks if all Device are ready before proceed to Boot
 * **codecpatch**: Patch for Synocodectool (Don't use with Arc Patch)
@@ -19,9 +20,9 @@
 * **hdddb**: Adds your Drives to DSM DriveDB
 * **hostspatch**: Prevent DSM from calling Home, can break Syno Services
 * **i915**: Patch i915 Modul for some Intel iGPU (Only Apollolake & Geminilake Models)
-* **nvmecache**: Allow the User to create NVMe Cache on DS918+, DS419+, DS719+, DS1019+, DS1621xs+ and RS1619xs+
-* **nvmevolume**: Allow the User to create NVMe Storage Volume
-* **nvmesystem**: Allow the User to create NVMe Storage Volume on SA6400 (Support NVMe only, but need 2 NVMe Disks)
+* **nvmecache**: Create NVMe Cache on DS918+, DS419+, DS719+, DS1019+, DS1621xs+ and RS1619xs+
+* **nvmevolume**: Create NVMe Storage Volume in DSM
+* **nvmesystem**: Install DSM to NVMe Disk (If not using SA6400, it will not be possible to create a Storage Pool on NVMe Disk)
 * **powersched**: Allows to use Timed Power Feature
 * **sensores**: Install sensors package to monitor temperature of CPU and other components
 * **surveillancepatch**: Patch [Surveillance Station 9.1.2](https://global.synologydownload.com/download/Package/spk/SurveillanceStation/9.1.2-10854/SurveillanceStation-x86_64-9.1.2-10854.spk) on all non DVA Models
