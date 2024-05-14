@@ -3,13 +3,13 @@
 * not connected while boot -> usb drive will be mounted as external
 
 If this will not work - Go to Synoinfo Section in Arc Config Mode and add these:
-* maxdisks "26" 
-* usbportcfg "0x00" 
-* esataportcfg "0x00"
-* internalportcfg "0x3ffffff"
+* Name: maxdisks / Value: 26 
+* Name: usbportcfg / Value: 0x00
+* Name: esataportcfg / Value: 0x00
+* Name: internalportcfg / Value: 0x3ffffff
 
 
-### Cmdline Options
+### Cmdline Options (Format: Name=Value)
 * disable_mtrr_trim (Disables kernel trim any uncacheable memory out.)
 * intel_idle.max_cstate=1 (Set the maximum C-state depth allowed by the intel_idle driver.)
 * pcie_port_pm=off (Disable the power management of the PCIe port.)
