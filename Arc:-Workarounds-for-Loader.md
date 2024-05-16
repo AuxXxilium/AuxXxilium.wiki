@@ -5,6 +5,7 @@
 * If you don’t get an ip while boot, shut down and power on (not restart) Device. Check for fastboot/silentboot is disabled.
 * If you encounter issues with Syno Connection or DSM Installation, disable IPv6 and DoT / DoH.
 * If you have an issue that your DSM is not shown in Network: Switch LKM "prod" or "dev" both can work, depends on Hardware.
+* If your NIC will not work after booting DSM: Arc Config Mode - Arc Options - DSM Modules - Edit Modules copied to DSM -> Add a new Line above "# kvm" and type "N YOUR_NIC_MODULE.ko" (can be found in Arc Config Mode - Sysinfo) -> TAB to OK and ENTER
 
 ### Disks
 * If your SAS Disks are not detected: Make sure your Disks use 512e or 4kn Blocksize.
