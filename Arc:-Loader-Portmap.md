@@ -1,4 +1,4 @@
-### Only necessary for nonDT Models
+### Only necessary for nonDT Models - Only for Sata Controller
 
 * If you don't know anything about SataPortMap, SataRemap or AhciRemap. Look at Sysinfo in Arc and look at your Drive Mapping. Now you can choose an Option.
 * Please avoid empty Slots on Sata Controller (if possible), this will make things easier.
