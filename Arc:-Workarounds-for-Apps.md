@@ -1,8 +1,6 @@
-### AME Workaround (If Arc Patch isn't working)
-* Select random Serial/Mac while configure the Loader
+### AME Workaround
+* Select random Serial/Mac (or use Arc Patch) while configure the Loader
 * Add "amepatch" and "codecpatch" to get AME working.
-* In this case you will loose QC Functions.
 
 ### QC Workaround
-* Select Arc Patch and Build
-* It is possible that you will not be able to use AME (on SA6400).
+* Decrypt Arc Patch (If you are eligible to get the decryption key) and reconfigure the loader with Arc Patch settings.
