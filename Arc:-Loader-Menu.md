@@ -59,5 +59,6 @@
 * **Backup/Restore/Recovery** - (Backup / Restore / Recover your DSM Config)
 * **Offline Mode: true / false** - (Activate or deactivate offline installation of DSM)
 * **Choose a Keymap** - (Select the Keymap for your region)
+* **Decrypt Arc Config** - (Key can be found in my Discord)
 * **Update** - (Update Loader Version)
 * **Credits** - (Show Credits screen)
