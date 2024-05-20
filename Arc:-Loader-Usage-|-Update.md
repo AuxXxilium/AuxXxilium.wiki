@@ -4,6 +4,7 @@ To use this project, download the latest Image available and 'burn' it to a `USB
 
 ### Arc Patch Key
 
+* You will still be able to use everything except QC, even without Arc Patch.
 * The Key can be found in my Discord after doing the mentioned steps in #arc-read-me-first channel.
 
 ### DSM Installation
