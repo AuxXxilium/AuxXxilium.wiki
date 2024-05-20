@@ -2,6 +2,10 @@
 
 To use this project, download the latest Image available and 'burn' it to a `USB Stick` or `virtual SATA Disk 0:0 in Hypervisor`. Set first Bootdevice in Bios to match the Bootmedia and follow the Informations on the screen. When booting, the user can call the "arc.sh" command from the computer itself, access via SSH. You can also use the virtual Terminal (ttyd) by typing the Address provided on the Screen `http://(IP):7681`. The loader will automatically increase the Size of the last Partition and use the free Space as Cache.
 
+### Arc Patch Key
+
+* The Key can be found in my Discord after doing the mentioned steps in #arc-read-me-first channel.
+
 ### DSM Installation
 
 * DSM will be installed to all Disks in System, at first Installation or later if you create a Storage Pool!
