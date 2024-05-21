@@ -2,8 +2,6 @@
 
 `>>>Make sure you only select additional Addons you need.<<<`
 
-`Note: Some App specific Patches need a reboot after App Installation to apply.`
-
 * **disks**: Patches Syno Storage Map to match your Config (always selected)
 * **eudev**: Eudev Daemon - to get your Devices working (always selected)
 * **localrss**: Local RSS Server for DSM Installation (always selected)
@@ -12,6 +10,8 @@
 * **acpid**: ACPI Daemon - to use ACPI Features (always selected)
 * **updatenotify**: Notify User inside DSM if Arc Update is available (always selected)
 ---
+`Note: Some App specific Patches need a reboot after App Installation to apply.`
+
 * **amepatch**: Patch for Syno AME (Don't use with Arc Patch)
 * **bootwait**: Checks if all Device are ready before proceed to Boot
 * **codecpatch**: Patch for Synocodectool (Don't use with Arc Patch)
