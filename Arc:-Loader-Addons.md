@@ -12,9 +12,9 @@
 ---
 `Note: Some App specific Patches need a reboot after App Installation to apply.`
 
-* **amepatch**: Patch for Syno AME (Don't use with Arc Patch)
+* **amepatch**: Patch for Syno AME
 * **bootwait**: Checks if all Device are ready before proceed to Boot
-* **codecpatch**: Patch for Synocodectool (Don't use with Arc Patch)
+* **codecpatch**: Patch for Synocodectool
 * **cpuinfo**: Adds real CPU Informations to Control Panel
 * **expands**: Update ca.cert & usb.ids
 * **hdddb**: Adds your Drives to DSM DriveDB
