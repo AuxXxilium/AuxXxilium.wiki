@@ -1,6 +1,6 @@
 ### Addons
 
-`>>>Make sure you only select additional Addons you need.<<<`
+`>>> Make sure you only select additional Addons you need! <<<`
 
 * **disks**: Patches Syno Storage Map to match your Config (always selected)
 * **eudev**: Eudev Daemon - to get your Devices working (always selected)
