@@ -23,24 +23,20 @@ To use this project, download the latest Image available and 'burn' it to a `USB
 * It is not possible to install DSM to a specified Disk if you connect more Disks!
 * If your Installation fails with a message like "... open TCP Port 23 ..." check your [Portmap](https://github.com/AuxXxilium/AuxXxilium/wiki/Arc:-Loader-SataPortMap-&-SataRemap).
 
-### Use Display Output
+## Connect to Arc Loader
+* Use Display Output
+> * You can use a connected Display to setup the Loader. Loader will be shown automatically.
 
-* You can use a connected Display to setup the Loader. Loader will be shown automatically.
+* Use Webterminal
+> * You can use Webterminal: `http://IP:7681` to setup the Loader. Loader will be shown automatically.
 
-### Use Webterminal
+* Use SSH
+> * You can use SSH: User: `root` Password: `arc` to setup the Loader. Loader can be launched with `arc.sh`.
 
-* You can use Webterminal: `http://IP:7681` to setup the Loader. Loader will be shown automatically.
+## Reboot to Arc from inside DSM
+> * Reboot to Loader from DSM `loader-reboot.sh config` or `/usr/bin/loader-reboot.sh config`.
 
-### Use SSH
-
-* You can use SSH: User: `root` Password: `arc` to setup the Loader. Loader can be launched with `arc.sh`.
-
-### Reboot to Arc from DSM
-
-* Reboot to Loader from DSM `loader-reboot.sh config` or `/usr/bin/loader-reboot.sh config`.
-
-### Arc Update
-
+## Arc Loader Update
 * Best option is to replace the Bootmedia with the new Arc Version
 * Or you can select "Upgrade Loader" in Arc Update Section
 * All Subversions have to be lower or equal to Arc Release. ( Arc 23.11.1 and Addons 23.10.28 -> working / Arc 23.11.1 and Addons 23.11.4 -> not working)
@@ -49,7 +45,6 @@ To use this project, download the latest Image available and 'burn' it to a `USB
 * If you Update from a pre 24.2.1 Release, you need to do a `DSM force Reinstall`.
 
 ### DSM Update
-
 * You can Update to every new Version of DSM until the Buildnumber will not change, without Loader Update.
 
 `Note: All build later than 23.10.1b have livepatching - If a new DSM Version is found and your Loader doesn’t support it, the Loader will try to get latest source from Github. If there is no Update at this time, you only have to wait for the new files and boot again. `
