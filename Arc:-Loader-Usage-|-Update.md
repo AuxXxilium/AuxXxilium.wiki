@@ -2,6 +2,16 @@
 
 To use this project, download the latest Image available and 'burn' it to a `USB Stick` or `virtual SATA Disk 0:0 in Hypervisor`. Set first Bootdevice in Bios to match the Bootmedia and follow the Informations on the screen. When booting, the user can call the "arc.sh" command from the computer itself, access via SSH. You can also use the virtual Terminal (ttyd) by typing the Address provided on the Screen `http://(IP):7681`. The loader will automatically increase the Size of the last Partition and use the free Space as Cache.
 
+### Arc Build Loader
+
+* Flash image to an USB Stick or boot from .img/.vmdk in VM
+* Boot to Arc Config Mode
+* Enter your key in "Decrypt Arc Patch" <- only if needed and you got a key.
+* Select your Model and follow the instructions
+* Build Loader
+* Boot Loader
+* Follow the instructions on Screen
+
 ### Arc Patch Key
 
 * You will still be able to use everything except QC, even without Arc Patch.
