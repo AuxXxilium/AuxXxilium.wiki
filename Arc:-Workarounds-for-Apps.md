@@ -4,3 +4,7 @@
 
 ### QC Workaround
 * Decrypt Arc Patch (If you are eligible to get the decryption key) and reconfigure the loader with Arc Patch settings.
+
+### Surveillance Workaround
+* Use correct Surveillance Version
+* The Patch is build for [Surveillance Station 9.1.2](https://global.synologydownload.com/download/Package/spk/SurveillanceStation/9.1.2-10854/SurveillanceStation-x86_64-9.1.2-10854.spk) and non DVA Models (Feed will reload every hour, needed to bypass Security/Timebomb in DSM)
