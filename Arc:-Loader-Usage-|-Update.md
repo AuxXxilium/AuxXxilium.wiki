@@ -6,7 +6,7 @@ To use this project, download the latest Image available and 'burn' it to a `USB
 
 * Flash image to an USB Stick or boot from .img/.vmdk in VM
 * Boot to Arc Config Mode
-* Enter your key in "Decrypt Arc Patch" <- only if needed and you got a key.
+* Enter your key in "Decrypt Arc Patch" <- only if needed and you got a key
 * Select your Model and follow the instructions
 * Build Loader
 * Boot Loader
