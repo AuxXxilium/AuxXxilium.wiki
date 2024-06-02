@@ -4,18 +4,19 @@ To use this project, download the latest Image available and 'burn' it to a `USB
 
 ### Arc Build Loader
 
-* Flash image to an USB Stick or boot from .img/.vmdk in VM
-* Boot to Arc Config Mode
-* Enter your key in "Decrypt Arc Patch" <- only if needed and you got a key
-* Select your Model and follow the instructions
+* Flash image to an USB Stick or boot from .img/.vmdk in VM.
+* Boot to Arc Config Mode.
+* Enter your key in "Decrypt Arc Patch" <- only if needed and you got a key.
+* Select your Model and follow the instructions.
 * Build Loader
 * Boot Loader
-* Follow the instructions on Screen
+* Follow the instructions on Screen.
 
 ### Arc Patch Key
 
 * You will still be able to use everything except QC, even without Arc Patch.
 * The Key can be found in my Discord after doing the mentioned steps in #arc-read-me-first channel.
+* The Key need to be applied before you start with "Choose Model".
 
 ### DSM Installation
 
@@ -40,8 +41,8 @@ To use this project, download the latest Image available and 'burn' it to a `USB
 > * Reboot to Loader from DSM `loader-reboot.sh update` or `/usr/bin/loader-reboot.sh update`.
 
 ## Arc Loader Update
-* Best option is to replace the Bootmedia with the new Arc Version
-* Or you can select "Upgrade Loader" in Arc Update Section
+* Best option is to replace the Bootmedia with the new Arc Version.
+* Or you can select "Upgrade Loader" in Arc Update Section.
 * All Subversions have to be lower or equal to Arc Release. ( Arc 23.11.1 and Addons 23.10.28 -> working / Arc 23.11.1 and Addons 23.11.4 -> not working)
 * It is possible to restore your Config in Loader, but not all Versions work with new Loader.
 * If you have activated hardware encryption, you will loose your hardware key for encryption.
