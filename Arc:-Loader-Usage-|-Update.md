@@ -33,8 +33,11 @@ To use this project, download the latest Image available and 'burn' it to a `USB
 * Use SSH
 > * You can use SSH: User: `root` Password: `arc` to setup the Loader. Loader can be launched with `arc.sh`.
 
-## Reboot to Arc from inside DSM
+## Reboot to Arc Config Mode from inside DSM
 > * Reboot to Loader from DSM `loader-reboot.sh config` or `/usr/bin/loader-reboot.sh config`.
+
+## Reboot to Arc Update Mode from inside DSM
+> * Reboot to Loader from DSM `loader-reboot.sh update` or `/usr/bin/loader-reboot.sh update`.
 
 ## Arc Loader Update
 * Best option is to replace the Bootmedia with the new Arc Version
