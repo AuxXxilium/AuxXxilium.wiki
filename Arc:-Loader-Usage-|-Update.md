@@ -10,7 +10,7 @@ To use this project, download the latest Image available and 'burn' it to a `USB
 * Select your Model and follow the instructions.
 * Build Loader
 * Boot Loader
-* Follow the instructions on Screen.
+* Follow the instructions on screen.
 
 ### Arc Patch Key
 
