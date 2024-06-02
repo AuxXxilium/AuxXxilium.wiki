@@ -48,5 +48,3 @@ To use this project, download the latest Image available and 'burn' it to a `USB
 
 ### DSM Update
 * You can Update to every new Version of DSM until the Buildnumber will not change, without Loader Update.
-
-`Note: All build later than 23.10.1b have livepatching - If a new DSM Version is found and your Loader doesn’t support it, the Loader will try to get latest source from Github. If there is no Update at this time, you only have to wait for the new files and boot again. `
