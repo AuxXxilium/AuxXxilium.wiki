@@ -41,11 +41,9 @@ To use this project, download the latest Image available and 'burn' it to a `USB
 > * Reboot to Loader from DSM `loader-reboot.sh update` or `/usr/bin/loader-reboot.sh update`.
 
 ## Arc Loader Update
-* Best option is to replace the Bootmedia with the new Arc Version.
-* Or you can select "Upgrade Loader" in Arc Update Section.
-* All Subversions have to be lower or equal to Arc Release. ( Arc 23.11.1 and Addons 23.10.28 -> working / Arc 23.11.1 and Addons 23.11.4 -> not working)
+* Best option is to replace the Bootmedia with the new Arc Version or you can select "Full-Upgrade Loader" in Arc Update Section. (You will loose key for hardware encryption)
 * It is possible to restore your Config in Loader, but not all Versions work with new Loader.
-* If you have activated hardware encryption and use "Full-Upgrade Loader", you will loose your hardware key for encryption.
+* All Subversions have to be lower or equal to Arc Release. ( Arc 23.11.1 and Addons 23.10.28 -> working / Arc 23.11.1 and Addons 23.11.4 -> not working)
 * If you Update from a pre 24.2.1 Release, you need to do a `DSM force Reinstall`.
 
 ### DSM Update
