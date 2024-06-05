@@ -1,6 +1,9 @@
 ### AME Workaround
 * Select random Serial/Mac (or use Arc Patch) while configure the Loader
 * Add "amepatch" and "codecpatch" to get AME working.
+* Do not login to your Account!
+* Install AME in DSM.
+* Reboot to DSM.
 
 `There is possiblity that AME Patch will fail if you are already logged in with your Syno Account`
 
