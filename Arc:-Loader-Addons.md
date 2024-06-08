@@ -22,7 +22,7 @@
 * **i915**: Patch i915 Modul for some Intel iGPU (Only Apollolake & Geminilake Models)
 * **nvmecache**: Create NVMe Cache on DS918+, DS419+, DS719+, DS1019+, DS1621xs+ and RS1619xs+
 * **nvmevolume**: Create NVMe Storage Volume in DSM
-* **nvmesystem**: Install DSM to NVMe Disk (If not using SA6400, it will not be possible to create a Storage Pool on NVMe Disk)
+* **nvmesystem**: Install DSM to NVMe Disk (Only for epyc7002 like SA6400)
 * **powersched**: Allows to use Timed Power Feature
 * **sensores**: Install sensors package to monitor temperature of CPU and other components
 * **surveillancepatch**: Patch [Surveillance Station 9.1.2](https://global.synologydownload.com/download/Package/spk/SurveillanceStation/9.1.2-10854/SurveillanceStation-x86_64-9.1.2-10854.spk) on all non DVA Models
