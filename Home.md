@@ -1,5 +1,7 @@
 # Welcome to Wiki for Arc Loader
 
+This is the old Wiki -> New Location [FAQ & Wiki](https://auxxxilium.tech/wiki/)
+
 ## Important
 * It is highly recommended to use a fast USB flash drive (USB 3.0 or better) otherwise you will get a kernel panic.
 * You must have at least 4GB of RAM, both in Native/Baremetal and VMs.
